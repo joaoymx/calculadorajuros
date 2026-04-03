@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Juros Simples</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="container">
+
+    <header class="cabecalho">
+      <div class="icone-header">💰</div>
+      <h1>Juros Simples</h1>
+      <p class="subtitulo">Simule o rendimento do seu investimento</p>
+    </header>
+
+    <div class="card formulario">
+      <h2 class="titulo-secao">Dados do Investimento</h2>
+      <div class="campo">
+        <label for="valorInicial">Valor inicial (R$)</label>
+        <input
+          type="number"
+          id="valorInicial"
+          placeholder="Ex: 1000"
+          min="0"
+        />
+      </div>
+
+      <div class="campo">
+        <label for="taxaJuros">Taxa de juros mensal (%)</label>
+        <input
+          type="number"
+          id="taxaJuros"
+          placeholder="Ex: 2"
+          min="0"
+          step="0.01"
+          />
+      </div>
+
+      <div class="campo">
+        <label for="meses">Quantidade de meses</label>
+        <input
+          type="number"
+          id="meses"
+          placeholder="Ex: 12"
+          min="1"
+          />
+      </div>
+
+      <button class="botao-calcular" onclick="calcularJuros()">
+        Calcular
+      </button>
+      </div>
+
+    <div class="card resultado" id="resultado">
+      <h2 class="titulo-secao">Resultado</h2>
+
+      <div class="linha-resultado">
+        <span class="label-resultado">Valor investido</span>
+        <span class="valor-resultado" id="exibirCapital">—</span>
+      </div>
+
+      <div class="linha-resultado">
+        <span class="label-resultado">Juros ganhos</span>
+        <span class="valor-resultado destaque-juros" id="exibirJuros">—</span>
+      </div>
+
+      <div class="separador"></div>
+
+      <div class="linha-resultado total">
+        <span class="label-resultado">Montante total</span>
+        <span class="valor-resultado destaque-total" id="exibirMontante">—</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
